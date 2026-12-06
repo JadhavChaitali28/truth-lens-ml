@@ -200,12 +200,21 @@ st.markdown(
 def get_system() -> FakeNewsDetectorSystem:
     artifacts_dir = BASE_DIR / "artifacts"
     system = FakeNewsDetectorSystem(random_state=42)
+    loaded = False
     if artifacts_dir.exists() and (artifacts_dir / "metadata.json").exists():
-        system.load(artifacts_dir)
-    else:
+        try:
+            system.load(artifacts_dir)
+            loaded = bool(system.trained_pipelines)
+        except Exception:
+            loaded = False
+
+    if not loaded:
         X_train, X_test, y_train, y_test = load_dataset()
         system.train_and_compare(X_train, y_train, X_test, y_test)
-        system.save(artifacts_dir)
+        try:
+            system.save(artifacts_dir)
+        except Exception:
+            pass
     return system
 
 
