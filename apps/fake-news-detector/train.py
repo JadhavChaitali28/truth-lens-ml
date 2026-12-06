@@ -45,7 +45,7 @@ def main():
     args = parser.parse_args()
 
     print("=" * 70)
-    print("      CITADEL FAKE NEWS DETECTION SYSTEM — MODEL TRAINING      ")
+    print("      TRUTHLENS — NEWS VERACITY DETECTION MODEL TRAINING      ")
     print("=" * 70)
 
     # 1. Load Data

@@ -1,7 +1,4 @@
-"""
-Citadel Fake News Detection System - Modern Streamlit Dashboard
-Polished College ML Project UI with responsive layout, clear metrics, and refined typography.
-"""
+
 
 from __future__ import annotations
 
@@ -562,7 +559,7 @@ with tab2:
                 st.download_button(
                     label="📥 Download Audited CSV Report",
                     data=csv_buffer.getvalue(),
-                    file_name="citadel_veracity_audit_report.csv",
+                    file_name="truthlens_veracity_audit_report.csv",
                     mime="text/csv",
                 )
 

@@ -6,9 +6,9 @@ An enterprise-ready, modular Machine Learning system that classifies news articl
 
 ## 📌 Project Overview
 
-| Mini Project | Project Definition | Suggested ML Techniques |
+| Project | Project Definition | Suggested ML Techniques |
 | :--- | :--- | :--- |
-| **Fake News Detection System** | Develop an ML-based system that classifies a news article as potentially fake or genuine based on its textual content and linguistic features. | **TF-IDF, SVM, Random Forest, XGBoost** |
+| **TruthLens** | Develop an ML-based system that classifies a news article as potentially fake or genuine based on its textual content and linguistic features. | **TF-IDF, SVM, Random Forest, XGBoost** |
 
 ---
 
